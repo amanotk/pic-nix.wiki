@@ -18,3 +18,12 @@
 | WT2-Vector | 3.2167e+05 | 5.5136e+05 | 8.5648e+05 | 1.1824e+06  | 1.4535e+06 | 
 | WT3-Vector | 1.7176e+05 | 2.7558e+05 | 4.2893e+05 | 6.0117e+05  | 7.5032e+05 | 
 | WT4-Vector | 1.2964e+05 | 2.1010e+05 | 3.0505e+05 | 3.9569e+05  | 4.6356e+05 | 
+
+### Parallel Weak-Scaling Performance
+- Slight degradation from 1 to 8 nodes for the small chunk.
+- Otherwise very good scaling has been observed.
+
+| # Nodes | 1          | 8          | 24  | 96  | 384 | 1536       | 6144       | 
+| ------- | ---------- | ---------- | --- | --- | --- | ---------- | ---------- | 
+| Small   | 1.0838e+06 | 8.7271e+05 |     |     |     | 8.7774e+05 | 8.7755e+05 | 
+| Large   | 1.1246e+06 | 1.1472e+06 |     |     |     | 1.1611e+06 | 1.1727e+06 | 
