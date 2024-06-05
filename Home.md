@@ -1,1 +1,5 @@
-Welcome to the pic-nix wiki!
+# Welcome to the pic-nix wiki!
+
+## Contents
+- [[Governing Equation]] (including units)
+- [[Benchmark]]
