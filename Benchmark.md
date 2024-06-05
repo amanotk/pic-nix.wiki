@@ -7,7 +7,7 @@ The number of particle pushes per core per sec is measured under the following c
   - Only one chunk for the entire domain with the default size of 16^3.
 
 ## Performance Measurement
-- [[Fugaku|BenchmarkFugaku]]
+- [[Fugaku|BenchmarkFugaku#serial-performance]]
 - Kyoto
 
 # Parallel Weak-Scaling Performance
