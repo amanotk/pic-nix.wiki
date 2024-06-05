@@ -1,5 +1,4 @@
-# Running Tips
-
+# Configuration
 ## Application Section
 ### `basedir`
 All the output will be saved under the directory.
