@@ -19,8 +19,8 @@ $ cmake -S . -B build -C camke/linux-intel.cmake
 ```
 If you always want to use specific compiler options, you can prepare your own cache file and specify for configuration.
 
-## Examples
-### Fugaku
+# Building Examples
+## Fugaku
 Currently, the best performance is obtained with GCC-12.2, which can compile only on the computing node.  
 Suppose you are in an interactive session on a computing node. You first have to set up your compiler configuration.
 ```
