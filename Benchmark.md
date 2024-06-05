@@ -28,5 +28,5 @@ Two different chunk sizes (referred to as small or large) are adopted.
 Since the entire domain size is fixed, the numbers of chunks per core are different.
 
 ## Performance Measurement
-- Fugaku
+- [[Fugaku|BenchmarkFugaku#parallel-weak-scaling-performance]]
 - Kyoto
