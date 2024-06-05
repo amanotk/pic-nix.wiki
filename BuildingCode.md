@@ -1,4 +1,4 @@
-# Building Tips
+# Configuration
 
 ## Order of Shape Function
 You can specify the order of shape function during the configuration.  
@@ -9,7 +9,7 @@ We currently support shape functions up to 4th order. The 2nd-order will be used
 By default, we assume that the thread support level of the backend MPI library is `MPI_THREAD_MULTIPLE`.  
 You can specify `-D MPI_THREAD_MULTIPLE=OFF` to use a library that support only up to `MPI_THREAD_SERIALIZED` (such as Fujitsu MPI on Fugaku).  
 
-## Cache File
+## Using Cache File
 CMake can read variables from a cache file.  
 The 'cmake' directory provides various cache files for typical systems, including ones for Fugaku at Riken.
 
@@ -19,7 +19,7 @@ $ cmake -S . -B build -C camke/linux-intel.cmake
 ```
 If you always want to use specific compiler options, you can prepare your own cache file and specify for configuration.
 
-# Building Examples
+# Examples
 ## Fugaku
 Currently, the best performance is obtained with GCC-12.2, which can compile only on the computing node.  
 Suppose you are in an interactive session on a computing node. You first have to set up your compiler configuration.
