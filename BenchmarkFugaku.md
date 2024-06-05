@@ -21,12 +21,12 @@
 
 ### Parallel Weak-Scaling Performance
 - Slight degradation from 1 to 8 nodes for the small chunk.
-- Otherwise very good scaling has been observed.
+- Otherwise excellent scaling has been observed.
 
-| # Nodes | 1          | 8          | 24  | 96  | 384 | 1536       | 6144       | 
-| ------- | ---------- | ---------- | --- | --- | --- | ---------- | ---------- | 
-| Small   | 1.0838e+06 | 8.7271e+05 |     |     |     | 8.7774e+05 | 8.7755e+05 | 
-| Large   | 1.1246e+06 | 1.1472e+06 |     |     |     | 1.1611e+06 | 1.1727e+06 | 
+| # Nodes | 1          | 8          | 24         | 96         | 384        | 1536       | 6144       | 
+| ------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- | 
+| Small   | 1.0838e+06 | 8.7271e+05 | 8.5949e+05 | 8.4357e+05 | 8.6001e+05 | 8.7774e+05 | 8.7755e+05 | 
+| Large   | 1.1246e+06 | 1.1472e+06 | 1.1496e+06 | 1.1154e+06 | 1.1526e+06 | 1.1611e+06 | 1.1727e+06 | 
 
 The number of chunks dimensions used are as follows.
 
