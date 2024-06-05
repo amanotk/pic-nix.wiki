@@ -1,5 +1,6 @@
 # June 2024
 ## GCC-12.2 on computing node
+- [[Revision|https://github.com/amanotk/pic-nix/tree/73a45e1368c22b9f736d23b13b3264d907dac1e3]]
 - No significant dependence on chunk size has been seen (not shown).
 - WT is only slightly slower than MC.
 - Vector version performs better for around PPC >= 8.
