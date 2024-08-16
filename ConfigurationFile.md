@@ -1,8 +1,8 @@
-# Configuration File
+# General
 The application supports both TOML and JSON formats for the configuration file.  
 While both formats are acceptable, TOML is the default and recommended format due to its human-readable nature.
 
-## `application` section
+# `application` section
 This section in the configuration file is used to specify various settings and options for the application. This section is mandatory.
 
 * `basedir` (string, optional, default ".")  
@@ -18,7 +18,7 @@ Example:
   iomode = 'posix'
 ```
 
-### `application.log` (table, optional)
+## `application.log` (table, optional)
 Configuration for logging settings. The log file is stored in MessagePack format (.msgpack extension). The file is automatically flushed when either the `interval` steps are reached or the `flush` time has elapsed. The actual log file path will be `<basedir>/<path>/<prefix>.msgpack`.
 
 * `interval` (integer, optional, default 100)  
@@ -40,7 +40,7 @@ interval = 50
 flush = 5.0
 ```
 
-### `application.mpistream` (table, optional)
+## `application.mpistream` (table, optional)
 Configuration for MPI stream redirection. This section controls how stdout and stderr from MPI processes are redirected and managed.
 
 * `path` (string, optional, default "")  
@@ -59,7 +59,7 @@ path = "mpi_output"
 max_files_per_dir = 2048
 ```
 
-### ``application.rebalance`` (table, optional)
+## ``application.rebalance`` (table, optional)
 Configuration for load balancing operations. This section controls how often the application performs dynamic load balancing.
 
 * `interval` (integer, optional, default 10)  
@@ -77,7 +77,7 @@ interval = 20
 loglevel = 2
 ```
 
-### `application.option` (table, optional)
+## `application.option` (table, optional)
 Configuration for various simulation options.
 
 * `vectorization` (table or string, optional, default "scalar")  
@@ -114,11 +114,11 @@ friedman = 0.1
 cell_load = 2.0
 ```
 
-## `diagnostic` section
+# `diagnostic` section
 
 The `diagnostic` section in the configuration file allows you to specify various diagnostic outputs for your simulation.
 
-### General Structure
+## General Structure
 The diagnostic section in the configuration file is specified as an array of diagnostics, allowing multiple diagnostic configurations to be defined. Each diagnostic is represented by a separate `[[diagnostic]]` entry.
 
 Example:
@@ -136,7 +136,7 @@ interval = 1000
 
 Each entry will be processed based on the `name` (specifies the type of diagnostic), and the result will be saved to the directory specified by `prefix`. In other words, you may have multiple entries with the same diagnostic type but with different parameters.
 
-### Common Parameters
+## Common Parameters
 These parameters are applicable to all diagnostic types:
 
   * `interval` (integer, optional): Specifies how often the diagnostic should be performed, in simulation steps.
@@ -144,7 +144,7 @@ These parameters are applicable to all diagnostic types:
   * `end` (integer, optional, default: maximum integer value): The step at which to end the diagnostic.
   * `prefix` (string, optional): A prefix for the output files.
 
-### `history`
+## `history`
 The history diagnostic tracks the time evolution of various global quantities, such as the time step, simulation time, divergence errors of E and B fields, electromagnetic energy, and particle energy for each species.
 
 Example:
@@ -154,7 +154,7 @@ name = "history"
 interval = 100
 ```
 
-### `load`
+## `load`
 The load diagnostic provides information about the computational workload distribution.
 
 Example:
@@ -165,7 +165,7 @@ interval = 1000
 prefix = "load"
 ```
 
-### `resource`
+## `resource`
 The resource diagnostic provides information about computational resource usage.  
 You may specify the parameters:  
   * `node` (string, optional): Specifies the level of detail for node-level statistics.
@@ -184,7 +184,7 @@ node = "full"
 rank = "stats"
 ```
 
-### `field`
+## `field`
 The field diagnostic outputs electromagnetic field and moment data.
 
 Example:
@@ -195,7 +195,7 @@ interval = 100
 prefix = "field_output"
 ```
 
-### `particle`
+## `particle`
 The particle diagnostic outputs randomly selected particle data for all species.
 
 Parameters specific to this diagnostic:
@@ -210,7 +210,7 @@ fraction = 0.01
 prefix = "particle_output"
 ```
 
-### `pickup_tracer`
+## `pickup_tracer`
 This diagnostic marks particles as tracers based on specified criteria.
 
 Parameters specific to this diagnostic:
@@ -233,7 +233,7 @@ zmax = 1.0
 fraction = 0.001
 ```
 
-### `tracer`
+## `tracer`
 This diagnostic outputs data for particles marked as tracers.
 
 Parameters specific to this diagnostic:
@@ -247,8 +247,8 @@ species = 0
 prefix = "tracer_output"
 ```
 
-## `parameter` section
-### Grid and Chunk
+# `parameter` section
+## Grid and Chunk
 The number of grids and chunks can be specified by the following options:
 - `Nx`: The number of grids in the x-direction (for the entire domain).
 - `Ny`: The number of grids in the y-direction (for the entire domain).
