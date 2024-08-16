@@ -1,4 +1,4 @@
-# Configuration
+# Build Configuration
 
 ## Order of Shape Function
 You can specify the order of shape function during the configuration.  
