@@ -16,6 +16,6 @@ The 'cmake' directory provides various cache files for typical systems, includin
 
 For instance, you can specify `cmake/linux-intel.cmake` via the command line to configure with Intel OneAPI and Intel MPI as follows:
 ```
-$ cmake -S . -B build -C camke/linux-intel.cmake
+$ cmake -S . -B build -C cmake/linux-intel.cmake
 ```
 If you always want to use specific compiler options, you can prepare your own cache file and specify for configuration.
