@@ -30,11 +30,11 @@ The charge and current densities are calculated from the distribution function a
 \begin{aligned}
 & \rho = \sum_{s} q_s \int \frac{1}{\gamma} f_{s} (\symbfit{u}) d \symbfit{u},
 \\
-& \boldsymbol{J} = \sum_{s} q_s \int \frac{1}{\gamma} \symbfit{u} f_{s} (\symbfit{u}) d \symbfit{u}.
+& \boldsymbol{J} = \sum_{s} q_s \int \frac{\symbfit{u}}{\gamma} f_{s} (\symbfit{u}) d \symbfit{u}.
 \end{aligned}
 ```
 
-The plasma and cyclotron frequencies are given respectively by
+With these definitions, the plasma and cyclotron frequencies are given respectively by
 ```math
 \begin{aligned}
 & \omega_{ps} = \left( \frac{n_s q_s^2}{m_s} \right)^{1/2}
@@ -43,3 +43,5 @@ The plasma and cyclotron frequencies are given respectively by
 \end{aligned}
 ```
 where $n_s$ is the number density.
+Note that these are for non-relativistic parameters.
+You may take into account the relativistic corrections if needed.
