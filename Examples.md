@@ -5,14 +5,14 @@ Following examples assume that your current directory is the repository top dire
 Assume a standard MPI library (such as OpenMPI, MPICH, etc) is installed.  
 Then, you can simply build the code via:
 ```
-$ cmake -S . -B build -C camke/linux-gcc.cmake
+$ cmake -S . -B build -C cmake/linux-gcc.cmake
 $ cmake --build build
 ```
 
 ## Intel OneAPI with IntelMPI
 You can do as follows in a typical Intel-based supercomputer environment.
 ```
-$ cmake -S . -B build -C camke/linux-intel.cmake
+$ cmake -S . -B build -C cmake/linux-intel.cmake
 $ cmake --build build
 ```
 
